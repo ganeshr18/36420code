@@ -1,0 +1,3 @@
+- Avoid editing the top-level `build.gradle` unless there is a clear need.
+- Do not modify the plugin versions in `build.gradle` yourself.
+- Legacy AprilTag OpModes must check whether each detection is a cluster or singleton before use.
